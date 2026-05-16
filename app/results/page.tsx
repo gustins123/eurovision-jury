@@ -61,7 +61,7 @@ export default function Results() {
         <button className="text-white"><Menu size={24} /></button>
         <div className="text-center">
           <h1 className="font-bold text-lg tracking-wide">Results</h1>
-          <p className="text-euroPink text-xs font-semibold tracking-wider">Grand Final 2024</p>
+          <p className="text-euroPink text-xs font-semibold tracking-wider">Grand Final 2026</p>
         </div>
         <button onClick={fetchResults} className={`text-white p-2 ${loading ? 'animate-spin' : ''}`}>
           <RefreshCw size={20} />
